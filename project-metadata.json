@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-thumbnail-technical-audit",
+  "title": "UnlimitedBD Thumbnail Technical Audit",
+  "summary": "Inspect thumbnail dimensions, aspect ratio, luminance spread and edge contrast from decoded pixels and flag weak technical characteristics.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library; separately installed FFmpeg and FFprobe for media mode",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Synthetic JSON example schema or trusted local media",
+    "outputs": "Deterministic JSON review evidence (timing benchmark measurements vary); no external side effects.",
+    "limitations": "Technical image heuristics with a configured 1280x720 and 16:9 target, not a platform rule or click-through prediction. No OCR, subject recognition or aesthetic assessment. Media mode uses only trusted local files up to 512 MiB, installed FFmpeg/FFprobe, and bounded sample windows (generally first 30 seconds; native frames capped at 1800). No video upload or modification. External FFmpeg distribution licenses apply."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json",
+    "media_io.py",
+    "fixtures.py"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "thumbnail",
+    "image-quality",
+    "contrast",
+    "video-publishing",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Thumbnail",
+    "#ImageQuality",
+    "#Contrast",
+    "#VideoPublishing",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Inspect thumbnail dimensions, aspect ratio, luminance spread and edge contrast from decoded pixels and flag weak technical characteristics. Technical image heuristics with a configured 1280x720 and 16:9 target, not a platform rule or click-through prediction. No OCR, subject recognition or aesthetic assessment.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

@@ -1,0 +1,9 @@
+# UnlimitedBD Thumbnail Technical Audit
+
+> Inspect thumbnail dimensions, aspect ratio, luminance spread and edge contrast from decoded pixels and flag weak technical characteristics.
+
+- [README](README.md): usage and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): audit function.
+
+Technical image heuristics with a configured 1280x720 and 16:9 target, not a platform rule or click-through prediction. No OCR, subject recognition or aesthetic assessment.
